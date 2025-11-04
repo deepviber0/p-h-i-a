@@ -1,0 +1,14 @@
+# Python virtual environments
+myenv/
+Code/myenv/
+
+# Node modules
+node_modules/
+Code/phia-calm-insight/node_modules/
+
+# IDE and OS files
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
